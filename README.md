@@ -9,11 +9,9 @@
 </picture>
 
 - 👋 Hi, I'm Aizwal  
-- 💻 Software Engineer  
-- 🕸 Full-Stack Web Developer  
-- ☕️ Indie Hacker  
-- 👀 Learning AI/ML  
-- 📍 Living in Bangalore, India  
+- 💻 Software Engineer   
+- 👀 Learning AI
+- 📍 Living in Singapore 
 - 📫 Reach me: **jaiswalaman97@gmail.com**  
 - 🌍 [Portfolio](https://aizwal9.dev)  
 
